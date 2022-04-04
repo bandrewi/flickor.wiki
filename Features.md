@@ -1,8 +1,9 @@
-Feature: Photos - Required 1st feature with Full CRUD
-Feature: Albums
-Feature: Comments
-Feature: Favorites
-Feature: Tags
+Photos - Required 1st feature with Full CRUD
+Albums
+Comments
+Favorites
+Tags
+
 Bonus: Follows
 Bonus: AWS Upload
 Bonus: Google Maps
