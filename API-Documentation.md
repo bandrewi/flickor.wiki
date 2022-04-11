@@ -4,7 +4,7 @@
   * `DELETE /api/session/`
   * `GET /api/session/`
   * `POST /api/users/`
-[API Documentation](https://github.com/bandrewi/solo-project/wiki/API-Documentation)
+
 # Photos
 * Users can create, view, update, and delete their photos
   * `POST /api/photos/new`
