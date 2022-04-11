@@ -12,9 +12,9 @@
 
 
 ## Features Under Progress
-*Albums
-*Comments
-*Tags
-*Follows
-*AWS Upload
-*Google Maps
+* Albums
+* Comments
+* Tags
+* Follows
+* AWS Upload
+* Google Maps
